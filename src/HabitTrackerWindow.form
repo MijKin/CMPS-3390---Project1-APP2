@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="HabitTrackerWindow">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="BorderLayout" hgap="0" vgap="0">
+    <constraints>
+      <xy x="20" y="20" width="500" height="400"/>
+    </constraints>
+    <properties/>
+    <border type="none"/>
+    <children>
+      <scrollpane id="675ba">
+        <constraints border-constraint="Center"/>
+        <properties/>
+        <border type="none" title="Habits"/>
+        <children>
+          <component id="34f36" class="javax.swing.JTable" binding="habitTable">
+            <constraints/>
+            <properties>
+              <autoCreateRowSorter value="true"/>
+              <showVerticalLines value="true"/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <grid id="bf935" layout-manager="FlowLayout" hgap="5" vgap="5" flow-align="1">
+        <constraints border-constraint="South"/>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="882ff" class="javax.swing.JLabel" binding="Habit">
+            <constraints/>
+            <properties>
+              <text value="Habit: "/>
+            </properties>
+          </component>
+          <component id="2ebbc" class="javax.swing.JTextField" binding="habitInput">
+            <constraints/>
+            <properties>
+              <columns value="17"/>
+            </properties>
+          </component>
+          <component id="5dae7" class="javax.swing.JButton" binding="addButton">
+            <constraints/>
+            <properties>
+              <text value="Add"/>
+            </properties>
+          </component>
+          <component id="a445b" class="javax.swing.JButton" binding="saveButton">
+            <constraints/>
+            <properties>
+              <text value="Save"/>
+            </properties>
+          </component>
+          <component id="dd089" class="javax.swing.JButton" binding="loadButton">
+            <constraints/>
+            <properties>
+              <text value="Load"/>
+            </properties>
+          </component>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
